@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-evenly;
+  /* padding: 15px 40px; */
+  /* margin-left: 200px; */
+  background-color: lightblue;
+}
+
+.logo img {
+  width: 300px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  text-transform: capitalize;
+}
+#a {
+  margin-left: 350px;
+  color: black;
+  font-size: 18px;
+  text-transform: capitalize;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+#b {
+  background-color: black;
+  color: white;
+  border-radius: 180px;
+  padding: 15px 30px;
+  text-transform: capitalize;
+}
+.title {
+  margin-top: 30px;
+  background-color: lightblue;
+  height: 500px;
+  background-image: url(https://plus.unsplash.com/premium_photo-1669295395768-6ef852fddc90?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bmF0dXJlJTIwd2FsbHBhcGVyfGVufDB8fDB8fHww);
+  h1 {
+    font-size: 50px;
+    width: 50%;
+    margin-left: 250px;
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+    font-weight: bold;
+  }
+  #c {
+    background-color: black;
+    color: white;
+    border-radius: 180px;
+    padding: 15px 30px;
+    text-transform: capitalize;
+    margin-left: 250px;
+    margin-top: 20px;
+  }
+}
+.manoj {
+  display: flex;
+  gap: 40px;
+  margin: 50px 0 60px;
+}
+
+.section {
+  display: flex;
+  justify-content: center;
+}
+
+#d {
+  width: 500px;
+  margin-left: 180px;
+}
+
+.ajay {
+  display: flex;
+  flex-direction: column;
+}
+
+/* heading */
+#e {
+  font-size: 24px;
+  width: 75%;
+  margin-bottom: 10px;
+}
+
+/* paragraph */
+#f {
+  font-size: 20px;
+  width: 70%;
+  margin-bottom: 20px;
+  line-height: 25px;
+}
+
+/* stats layout */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin: 20px 0;
+}
+
+.stats h2 {
+  width: 45%;
+  font-size: 18px;
+}
+
+#h,
+#i,
+#j,
+#k {
+  color: brown;
+  font-size: 28px;
+}
+
+/* icons text */
+h3 {
+  color: gray;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+#l {
+  width: 20px;
+}
+
+/* button */
+#g {
+  background-color: black;
+  color: white;
+  border-radius: 180px;
+  padding: 15px 30px;
+  margin-top: 20px;
+}
+
+.cards {
+  background-color: black;
+  color: white;
+  padding: 80px 0;
+}
+
+/* top section */
+.card {
+  margin-bottom: 60px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 0 180px;
+}
+
+#m {
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 15px;
+}
+
+#n {
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 88%;
+  line-height: 28px;
+  margin-right: 50px;
+}
+
+/* button */
+#o {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  padding: 5px 80px;
+  border-radius: 50px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.s{
+  display: flex;
+}
+/* white card */
+.shivu {
+  background-color: white;
+  color: black;
+  width: 300px;
+  padding: 30px;
+  border-radius: 15px;
+  margin-left: 180px;
+
+}
+
+.shivu img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.shivu h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.shivu p {
+  font-size: 16px;
+  line-height: 24px;
+}
+.satya{
+    background-color: white;
+  color: black;
+  width: 300px;
+  padding: 30px;
+  border-radius: 15px;
+  margin-left: 110px;
+}
+
+.satya img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+ 
+.satya h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.satya p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.govu{
+      background-color: white;
+  color: black;
+  width: 300px;
+  padding: 30px;
+  border-radius: 15px;
+  margin-left: 110px;
+}
+
+.govu img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.govu h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.govu p {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.footer {
+  margin-top: 80px;
+  align-items: center;
+  #q {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  #r {
+    font-size: 20px;
+    margin-bottom: 20px;
+    margin-left: 180px;
+    margin-right: 150px;
+    line-height: 28px;
+  }
+  #s {
+    font-size: 20px;
+    margin-left: 600px;
+    background-color: black;
+    color: white;
+    border-radius: 180px;
+    padding: 15px 30px;
+    margin-top: 20px;
+  }
+}
